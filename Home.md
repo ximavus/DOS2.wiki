@@ -9,10 +9,8 @@ Commands:
 
 `cls`: clears the console
 
-`ver`: prints the version of the OS (0.3 while writing this)
+`info`: displays some info about the OS and a link to this site for more info
 
 `graph`: switches to VGA mode 0x13 and prints a image based on the ticks since midnight (given by BIOS interrupt 0x1A with ax=0)
-
-`desc`: prints a minimalistic description
 
 `quit`: turns off the computer
